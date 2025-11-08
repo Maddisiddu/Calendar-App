@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Team Meeting",
+    "date": "2025-11-08",
+    "time": "10:00 AM",
+    "duration": "1h"
+  },
+  {
+    "title": "Project Review",
+    "date": "2025-11-10",
+    "time": "2:00 PM",
+    "duration": "2h"
+  },
+  {
+    "title": "Birthday Party 🎉",
+    "date": "2025-11-10",
+    "time": "7:00 PM",
+    "duration": "3h"
+  },
+  {
+    "title": "Hackathon Kickoff 🚀",
+    "date": "2025-11-15",
+    "time": "9:00 AM",
+    "duration": "6h"
+  },
+  {
+    "title": "Weekend Trip",
+    "date": "2025-11-16",
+    "time": "All Day",
+    "duration": "-"
+  }
+]

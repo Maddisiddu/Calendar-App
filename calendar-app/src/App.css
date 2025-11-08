@@ -1,0 +1,9 @@
+.app {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f9ff, #e0e7ff);
+  min-height: 100vh;
+  border-radius: 20px;
+}
